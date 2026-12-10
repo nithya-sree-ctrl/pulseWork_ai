@@ -63,7 +63,7 @@ import { Label } from "@/components/ui/label"
 }
 */
 import { useState } from  "react"
-import {loginStudent} from "../services/studentApi";
+import {loginStudent} from "../services/StudentApi.jsx";
 import { Button } from "@/components/ui/button";
 
 function Login(){
